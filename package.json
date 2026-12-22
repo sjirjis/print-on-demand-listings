@@ -1,0 +1,17 @@
+{
+  "name": "print-on-demand-listings",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/run.mjs",
+    "designs": "node scripts/make-pngs.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@fontsource/bricolage-grotesque": "^5.1.0",
+    "@fontsource/figtree": "^5.1.0",
+    "playwright": "^1.49.0",
+    "wrangler": "^4.0.0"
+  }
+}
